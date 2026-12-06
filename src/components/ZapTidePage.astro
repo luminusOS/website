@@ -4,7 +4,7 @@ import Header from './Header.astro';
 import Footer from './Footer.astro';
 import ProductIcon from './ProductIcon.astro';
 import type { Lang } from '../i18n/translations';
-import { translations, langPrefix, mainSite, links } from '../i18n/translations';
+import { translations, langPrefix, mainSite, links, siblingLinks } from '../i18n/translations';
 import '../styles/product-page.css';
 
 interface Props { lang: Lang }
@@ -85,7 +85,7 @@ const stepIcons = ['download', 'phone', 'history'] as const;
           <h2 class="zaptide-title"><ProductIcon name="shield" /><span>{page.privacyTitle}</span></h2>
           <p>{page.privacy}</p>
           <p>{page.privacyFiles}</p>
-          <a href={`${links.zaptideRepo}#install`}>{page.documentation} ↗</a>
+          <a href={`${siblingLinks(langPrefix(lang)).wiki}/zaptide/overview/`}>{page.documentation} ↗</a>
         </div>
         <div>
           <h2 class="zaptide-title"><ProductIcon name="info" /><span>{page.limitsTitle}</span></h2>
