@@ -20,6 +20,8 @@ para o pacote de sua preferência. Depois, abra o ZapTide.
 
 Nunca compartilhe um código de conexão real.
 
+![Ilustração de um celular conectado a um notebook com o ZapTide.](../../../../assets/zaptide-link.svg)
+
 ![Janela do ZapTide com lista de conversas à esquerda e mensagens à direita.](../../../../assets/zaptide-chat.webp)
 
 A captura mostra conversas e contatos fictícios.

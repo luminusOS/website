@@ -19,6 +19,8 @@ for your preferred package. Open ZapTide after installation.
 
 Never share a real linking code.
 
+![Illustration of a phone linked to a laptop running ZapTide.](../../../assets/zaptide-link.svg)
+
 ![ZapTide window with a chat list on the left and messages on the right.](../../../assets/zaptide-chat.webp)
 
 The screenshot shows fictional conversations and contacts.

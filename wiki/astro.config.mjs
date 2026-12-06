@@ -82,6 +82,13 @@ export default defineConfig({
           items: [
             { slug: 'zaptide/overview' },
             { slug: 'zaptide/guide' },
+            { slug: 'zaptide/accounts' },
+            { slug: 'zaptide/preferences' },
+            { slug: 'zaptide/messages' },
+            { slug: 'zaptide/media' },
+            { slug: 'zaptide/calls' },
+            { slug: 'zaptide/data' },
+            { slug: 'zaptide/lists' },
           ],
         },
         {
