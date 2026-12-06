@@ -77,6 +77,14 @@ export default defineConfig({
           ],
         },
         {
+          label: 'ZapTide',
+          translations: { 'pt-BR': 'ZapTide' },
+          items: [
+            { slug: 'zaptide/overview' },
+            { slug: 'zaptide/guide' },
+          ],
+        },
+        {
           label: 'Project',
           translations: { 'pt-BR': 'Projeto' },
           items: [
