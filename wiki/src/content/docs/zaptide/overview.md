@@ -17,9 +17,11 @@ for your preferred package. Open ZapTide after installation.
 2. Follow the instructions in ZapTide to link using a QR code or your phone number.
 3. Wait for your conversations to sync.
 
-![Diagram showing a phone linking to a laptop running ZapTide. The conversation is fictional.](../../../assets/zaptide-link.svg)
+Never share a real linking code.
 
-This illustration is a diagram, not a screenshot. Never share a real linking code.
+![ZapTide window with a chat list on the left and messages on the right.](../../../assets/zaptide-chat.webp)
+
+The screenshot shows fictional conversations and contacts.
 
 ## Use ZapTide
 

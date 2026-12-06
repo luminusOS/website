@@ -18,10 +18,11 @@ para o pacote de sua preferência. Depois, abra o ZapTide.
 2. Siga as instruções do ZapTide para conectar por código QR ou número de telefone.
 3. Aguarde a sincronização das conversas.
 
-![Diagrama de um celular conectado a um notebook com o ZapTide. A conversa é fictícia.](../../../../assets/zaptide-link.svg)
+Nunca compartilhe um código de conexão real.
 
-Esta imagem é um diagrama, não uma captura de tela. Nunca compartilhe um código
-de conexão real.
+![Janela do ZapTide com lista de conversas à esquerda e mensagens à direita.](../../../../assets/zaptide-chat.webp)
+
+A captura mostra conversas e contatos fictícios.
 
 ## Use o ZapTide
 

@@ -41,6 +41,40 @@ Controles padrão do GTK e diálogos do sistema seguem o idioma da área de trab
 
 Os nomes dos controles nas seções seguintes correspondem à interface em inglês.
 
+## Preferências
+
+Abra o menu principal do ZapTide e escolha **Preferences**. As opções estão
+organizadas nas páginas abaixo:
+
+- **Appearance**: escolha tema claro, escuro ou do sistema, paleta personalizada
+  e zoom. Também é possível controlar o envio com Enter, fotos dos remetentes,
+  dicas de atalhos e a barra lateral translúcida. A transparência depende do
+  suporte do compositor.
+- **Account**: escolha se os nomes da agenda têm prioridade e se os contatos
+  também são salvos no telefone.
+- **Notifications**: ative notificações, prévias e som; ajuste o intervalo
+  entre sons e os tempos para ficar offline.
+- **Storage**: configure downloads automáticos por tipo de anexo, a pasta de
+  downloads e a limpeza de mídia antiga.
+- **Background**: escolha se o ZapTide continua em execução após fechar a janela.
+- **Messaging**: escolha a velocidade padrão de reprodução de mensagens de voz.
+
+As opções de notificação e armazenamento são explicadas nas seções seguintes.
+
+As capturas mostram as páginas de preferências com conversas fictícias ao fundo:
+
+![Preferências de aparência com opções de tema e interface.](../../../../assets/preferences-appearance.png)
+
+![Preferências de conta.](../../../../assets/preferences-account.png)
+
+![Preferências de notificações.](../../../../assets/preferences-notifications.png)
+
+![Preferências de armazenamento com opções de download automático.](../../../../assets/preferences-storage.png)
+
+![Preferências de execução em segundo plano.](../../../../assets/preferences-background.png)
+
+![Preferências de mensagens.](../../../../assets/preferences-messaging.png)
+
 ## Mensagens
 
 Enter envia a mensagem e Shift+Enter insere uma linha; esse comportamento é
@@ -80,9 +114,9 @@ lista mantêm a indentação ao quebrar linha, e links permanecem selecionáveis
 e clicáveis. Balões se ajustam ao texto até o limite de largura da conversa;
 nomes, citações e anexos podem precisar de mais espaço.
 
-![Diagrama de uma conversa fictícia com uma mensagem formatada e um campo de texto com marcadores visíveis.](../../../../assets/zaptide-messages.svg)
+![Conversa de grupo no ZapTide com imagem, áudio, enquete e campo de mensagem.](../../../../assets/zaptide-media.webp)
 
-O diagrama usa mensagens fictícias e não é uma captura de tela.
+A captura mostra uma conversa fictícia.
 
 A formatação ainda não atingiu os limites necessários de processamento e
 memória para mensagens grandes com muita formatação e não está pronta para

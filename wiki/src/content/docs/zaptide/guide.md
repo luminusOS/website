@@ -36,6 +36,40 @@ ZapTide, open **Preferences → Appearance → Language**. Choose **English**,
 application. Choose **System default** to follow the desktop again. Standard
 GTK controls and system dialogs follow the desktop language.
 
+## Preferences
+
+Open the main ZapTide menu and select **Preferences**. The dialog groups
+settings into these pages:
+
+- **Appearance**: choose a light, dark, or system theme, a custom palette, and
+  zoom. You can also change Enter-to-send, sender pictures, shortcut hints, and
+  the translucent sidebar. The sidebar effect requires compositor support.
+- **Account**: choose whether address-book names take priority and whether saved
+  contacts are also saved to your phone.
+- **Notifications**: turn notifications, previews, and sound on or off; set
+  the pause between sounds and the delays before going offline.
+- **Storage**: configure automatic downloads by attachment type, the download
+  folder, and cleanup of old media.
+- **Background**: choose whether ZapTide keeps running after its window closes.
+- **Messaging**: choose the default playback speed for voice messages.
+
+The sections below explain notification and storage settings in more detail.
+
+These screenshots show the preferences pages with fictional conversations in
+the background:
+
+![Appearance preferences showing theme and interface options.](../../../assets/preferences-appearance.png)
+
+![Account preferences.](../../../assets/preferences-account.png)
+
+![Notification preferences.](../../../assets/preferences-notifications.png)
+
+![Storage preferences showing automatic download options.](../../../assets/preferences-storage.png)
+
+![Background preferences.](../../../assets/preferences-background.png)
+
+![Messaging preferences.](../../../assets/preferences-messaging.png)
+
 ## Messages
 
 Enter sends and Shift+Enter adds a line; this is configurable. Escape dismisses
@@ -75,9 +109,9 @@ keep their indentation when wrapped, and links remain selectable and clickable.
 Bubbles fit their text up to the conversation's width limit; sender names,
 quotes and attachments may need more space.
 
-![Diagram of a fictional conversation showing a formatted message and a composer with visible formatting markers.](../../../assets/zaptide-messages.svg)
+![A group conversation in ZapTide with an image, voice message, poll, and message field.](../../../assets/zaptide-media.webp)
 
-This diagram uses fictional messages and is not a screenshot.
+The screenshot shows a fictional conversation.
 
 Formatting has not met the required work and whole-process memory bounds for
 large, densely formatted messages and is not release-ready. The private GTK
