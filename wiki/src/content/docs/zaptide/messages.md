@@ -7,6 +7,15 @@ description: Send and manage messages.
 
 ### Write and open chats
 
+![The ZapTide window with the composer controls highlighted.](../../../assets/zaptide-chat-guide.webp)
+
+1. The avatar opens your account menu.
+2. The paperclip attaches photos, videos and files.
+3. The emoji button opens the emoji picker.
+4. The sticker button opens the sticker picker.
+5. The microphone records a voice message.
+6. The send button sends the message.
+
 Enter sends and Shift+Enter adds a line; this is configurable. Escape dismisses
 selection, edits or replies before closing the chat. **Close Chat** returns
 home, keeps drafts and marks nothing as read. Choosing an emoji returns focus
@@ -48,7 +57,7 @@ quotes and attachments may need more space.
 
 ![A group conversation in ZapTide with an image, voice message, poll, and message field.](../../../assets/zaptide-media.webp)
 
-The screenshot shows a fictional conversation.
+Both screenshots show fictional conversations.
 
 Formatting has not met the required work and whole-process memory bounds for
 large, densely formatted messages and is not release-ready. The private GTK

@@ -13,9 +13,17 @@ chamadas experimentais.
 Use o botão de telefone ou câmera em uma conversa individual. Chamadas
 recebidas aparecem na janela principal e oferecem Answer e Decline em uma
 notificação, inclusive para contas inativas. A tela da chamada tem controles
-de microfone e câmera. Você pode navegar pelas conversas e escolher **Return
-to call** na barra lateral. A aba Calls e os eventos nas conversas mostram
-o histórico, inclusive chamadas sincronizadas do telefone.
+de microfone e câmera. Você pode navegar pelas conversas durante a chamada e
+escolher **Return to call** na barra lateral.
+
+![A aba Calls da barra lateral, com chamadas perdidas, feitas e recebidas.](../../../../assets/zaptide-calls-guide.webp)
+
+1. A aba Calls lista o histórico de chamadas, inclusive as sincronizadas do
+   telefone. Um contador mostra as chamadas perdidas que você ainda não viu.
+2. Cada item mostra a pessoa, o tipo da chamada, o horário e a duração.
+   Selecione um para ver os detalhes.
+
+Os eventos nas conversas também registram as chamadas.
 
 Apenas uma chamada pode estar ativa. Uma segunda oferece **Decline** ou
 **End and answer**; ignorá-la registra uma chamada perdida. Não há espera

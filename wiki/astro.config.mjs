@@ -97,6 +97,7 @@ export default defineConfig({
               ],
             },
             { slug: 'zaptide/messages' },
+            { slug: 'zaptide/status' },
             { slug: 'zaptide/media' },
             { slug: 'zaptide/calls' },
             { slug: 'zaptide/data' },

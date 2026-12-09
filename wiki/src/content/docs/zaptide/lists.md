@@ -3,14 +3,21 @@ title: Lists and limitations
 description: Manage custom lists and review limitations.
 ---
 
-Status posts, communities and group administration are not supported.
-Custom lists made on the phone label chats and filter the chat list. In a
-chat's context menu, **Add to List** adds the chat to a list or, on a list
+Custom lists made on your phone label chats and filter the chat list.
+Communities and group administration are not supported.
+
+![The chat list with list labels under each chat and the filter button highlighted.](../../../assets/zaptide-lists-guide.webp)
+
+1. The filter button picks a list to show. The active list's name stays visible
+   above the chat list.
+2. Each chat shows the lists it belongs to as colored labels.
+
+In a chat's context menu, **Add to List** adds the chat to a list or, on a list
 that already has it (marked with a check), removes it. ZapTide reports the
-change as done only after its synced copy of the lists shows it.
-When lists are updating, unavailable or the connection is offline, the menu
-keeps **Add to list** visible and explains why it cannot be used. Channels and
-broadcasts cannot be added to a list.
+change as done only after its synced copy of the lists shows it. When lists are
+updating, unavailable or the connection is offline, the menu keeps **Add to
+list** visible and explains why it cannot be used. Channels and broadcasts
+cannot be added to a list.
 
 ## Create a list
 

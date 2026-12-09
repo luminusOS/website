@@ -1,12 +1,22 @@
 ---
 title: Contas e atualizações
-description: Gerencie contas e atualizações.
+description: Conecte, alterne e remova contas e mantenha o ZapTide atualizado.
 ---
 
-Conecte a conta pela opção **Aparelhos conectados** do WhatsApp, usando um
-código QR ou seu número de telefone. O avatar adiciona ou troca de conta.
-**Remove Account…** desconecta a conta e apaga seus dados locais; as outras
+## Conecte e alterne contas
+
+No telefone, abra **Aparelhos conectados** no WhatsApp e conecte o ZapTide com
+um código QR ou com seu número de telefone.
+
+![A janela do ZapTide com o avatar da conta e o menu principal destacados.](../../../../assets/zaptide-accounts-guide.webp)
+
+1. O avatar adiciona ou troca de conta.
+2. O menu principal reúne **Preferences** e os demais comandos do aplicativo.
+
+**Remove Account…** desconecta uma conta e apaga seus dados locais. As outras
 contas não são afetadas.
+
+## Atualize o ZapTide
 
 Instalações Flatpak feitas pelo repositório Luminus recebem atualizações com
 `flatpak update`, pelo GNOME Software ou pelo Discover. Para atualizar um
