@@ -3,9 +3,16 @@ title: Listas e limitações
 description: Gerencie listas personalizadas e consulte limitações.
 ---
 
-Publicações de status, comunidades e administração de grupos não são
-compatíveis. Listas personalizadas criadas no telefone identificam conversas
-e filtram a lista. No menu de contexto de uma conversa, **Add to List** a
+Listas personalizadas criadas no telefone identificam conversas e filtram a
+lista de conversas. Comunidades e administração de grupos não são compatíveis.
+
+![A lista de conversas com etiquetas de listas em cada conversa e o botão de filtro destacado.](../../../../assets/zaptide-lists-guide.webp)
+
+1. O botão de filtro escolhe a lista exibida. O nome da lista ativa continua
+   visível acima da lista de conversas.
+2. Cada conversa mostra as listas a que pertence como etiquetas coloridas.
+
+No menu de contexto de uma conversa, **Add to List** a
 adiciona a uma lista ou a remove de uma lista marcada. O ZapTide confirma
 a alteração somente quando sua cópia sincronizada a apresenta. Durante
 atualização, indisponibilidade ou falta de conexão, o menu mantém **Add to
