@@ -1,74 +1,25 @@
 ---
 title: Preferences
-description: Change the interface and application settings.
+description: Open ZapTide preferences and find every setting, page by page.
 ---
 
-## Interface language
+Open the main ZapTide menu and select **Preferences**. The window has six
+pages, shown as tabs at the bottom: **Appearance**, **Account**,
+**Notifications**, **Storage**, **Background** and **Messaging**. Use the
+search button at the top left to find a setting by name.
 
-ZapTide follows the desktop language by default. To choose a language for
-ZapTide, open **Preferences → Appearance → Language**. Choose **English**,
-**Español** or **Português (Brasil)**, then quit with Ctrl+Q and reopen the
-application. Choose **System default** to follow the desktop again. Standard
-GTK controls and system dialogs follow the desktop language.
+Changes apply as soon as you make them. The only exception is the interface
+language, which needs a restart.
 
-## Preferences
+Each page below has a screenshot with numbered highlights. The numbers match
+the settings listed under the screenshot. The screenshots show fictional
+conversations.
 
-Open the main ZapTide menu and select **Preferences**.
-
-The screenshots show fictional conversations.
-
-### Appearance
-
-Choose a light, dark, or system theme, a custom palette, and zoom. You can also
-change Enter-to-send, sender pictures, shortcut hints, and the translucent
-sidebar. The sidebar effect requires compositor support.
-
-![Appearance preferences showing theme and interface options.](../../../assets/preferences-appearance.png)
-
-### Account
-
-Choose whether address-book names take priority and whether saved contacts are
-also saved to your phone.
-
-![Account preferences.](../../../assets/preferences-account.png)
-
-### Notifications
-
-Turn notifications, previews, and sound on or off. Set the pause between sounds
-and the delays before going offline.
-
-![Notification preferences.](../../../assets/preferences-notifications.png)
-
-### Storage
-
-Configure automatic downloads by attachment type, the download folder, and
-cleanup of old media.
-
-![Storage preferences showing automatic download options.](../../../assets/preferences-storage.png)
-
-### Background
-
-Choose whether ZapTide keeps running after its window closes.
-
-![Background preferences.](../../../assets/preferences-background.png)
-
-### Messaging
-
-Choose the default playback speed for voice messages.
-
-![Messaging preferences.](../../../assets/preferences-messaging.png)
-
-## Notifications
-
-Under **Preferences → Notifications**, choose whether to play a sound and the
-minimum interval between sounds. The default is 30 seconds; choices range from
-no interval to two minutes, shared across chats and accounts. The desktop
-controls playback, including Do Not Disturb and its own sound settings.
-
-Flatpak uses version 2 of the notification portal for sound. Other builds use
-the desktop notification service when it supports sound. If neither supports
-it, or the app's sound is off, notifications still arrive and the desktop may
-play its own sound. [Sound attribution](https://github.com/luminusOS/zaptide/blob/main/assets/sounds/README.md).
-
-ZapTide goes offline soon after you leave it or stop using it, so WhatsApp can
-notify your phone. The delay is configurable under Notifications.
+| Page | What it controls |
+| --- | --- |
+| [Appearance](appearance/) | Language, theme, palette, zoom and input options. |
+| [Account](account/) | How contacts are named and saved. |
+| [Notifications](notifications/) | Alerts, sound and when ZapTide goes offline. |
+| [Storage](storage/) | Automatic downloads, the download folder and cleanup. |
+| [Background](background/) | What happens when you close the window. |
+| [Messaging](messaging/) | Voice message playback. |
