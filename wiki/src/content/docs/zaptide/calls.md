@@ -12,13 +12,21 @@ notification-button interaction. Treat calls as experimental.
 Use the phone or camera button in a direct chat. Incoming calls appear in the
 main window and offer Answer and Decline in a desktop notification, including
 for inactive accounts. The call screen has mute and camera controls. You can
-browse chats and choose **Return to call** in the sidebar. The Calls tab and
-chat events show call history, including calls synced from your phone.
+browse chats while a call runs and choose **Return to call** in the sidebar.
 
-Only one call can be active. A second offers **Decline** or **End and answer**;
-ignoring it leaves a missed call. There is no hold or busy reply. Only one
-waiting call is announced; a third just rings. Group calls do not ring, and
-quitting ends the call.
+![The Calls tab of the sidebar, listing missed, outgoing and incoming calls.](../../../assets/zaptide-calls-guide.webp)
+
+1. The Calls tab lists your call history, including calls synced from your
+   phone. A badge counts missed calls you have not seen.
+2. Each entry shows the person, the kind of call, the time and the duration.
+   Select one to see its details.
+
+Chat events also record calls.
+
+Only one call can be active. A second call offers **Decline** or **End and
+answer**, and ignoring it leaves a missed call. There is no hold or busy reply.
+Only one waiting call is announced; a third just rings. Group calls do not
+ring, and quitting ends the call.
 
 Calls use WhatsApp relay servers over UDP and the default microphone and
 speaker. Video needs a camera, an H.264 encoder (`openh264` or `x264`) and a

@@ -7,6 +7,15 @@ description: Envie e gerencie mensagens.
 
 ### Escreva e abra conversas
 
+![A janela do ZapTide com os controles do campo de mensagem destacados.](../../../../assets/zaptide-chat-guide.webp)
+
+1. O avatar abre o menu da conta.
+2. O clipe anexa fotos, vídeos e arquivos.
+3. O botão de emoji abre o seletor de emojis.
+4. O botão de figurinhas abre o seletor de figurinhas.
+5. O microfone grava uma mensagem de voz.
+6. O botão de envio envia a mensagem.
+
 Enter envia a mensagem e Shift+Enter insere uma linha; esse comportamento é
 configurável. Escape dispensa seleção, edição ou resposta antes de fechar a
 conversa. **Close Chat** volta à tela inicial, preserva rascunhos e não marca
@@ -48,7 +57,7 @@ nomes, citações e anexos podem precisar de mais espaço.
 
 ![Conversa de grupo no ZapTide com imagem, áudio, enquete e campo de mensagem.](../../../../assets/zaptide-media.webp)
 
-A captura mostra uma conversa fictícia.
+As duas capturas mostram conversas fictícias.
 
 A formatação ainda não atingiu os limites necessários de processamento e
 memória para mensagens grandes com muita formatação e não está pronta para
