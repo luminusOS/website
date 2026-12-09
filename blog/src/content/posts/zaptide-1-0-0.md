@@ -7,9 +7,9 @@ image: /img/zaptide/zaptide-v1.0.0-lists.png
 ---
 
 [ZapTide 1.0.0](https://github.com/luminusOS/zaptide/releases/tag/v1.0.0)
-lets you manage your WhatsApp custom lists from the desktop. It also adds Spanish and
-Turkish, a language selector, replies from a quick action or a touch swipe, and
-new controls for attachments and conversations. ZapTide is an unofficial WhatsApp
+lets you manage your WhatsApp custom lists from the desktop. The release also
+brings Spanish and Turkish translations with a language selector, and you can now
+reply with a quick action or a touch swipe. ZapTide is an unofficial WhatsApp
 client built with Rust, GTK4 and libadwaita.
 
 The screenshots below come from a demo build with fictional conversations. The
@@ -74,12 +74,13 @@ ZapTide back.
 
 ## Fixes
 
-Chat deletion is explicit and bounded, and ZapTide no longer waits for an
+Chat deletion is now explicit and bounded, and ZapTide no longer waits for an
 unanswered list recovery when it quits. Clicking the empty background closes the
-media viewer, and linked HD image duplicates are avoided. Boxed lists stay on
-cards with custom palettes, the new-contact dialog fits smaller windows, and the
-link page and account switcher are translated. Phone number parsing and
-validation are better.
+media viewer, and linked HD images no longer show up twice.
+
+Boxed lists stay on cards with custom palettes, and the new-contact dialog fits
+smaller windows. The link page and account switcher are translated, and phone
+numbers are parsed and validated more reliably.
 
 ## Known limitation
 
