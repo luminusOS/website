@@ -9,8 +9,8 @@ Os nomes dos controles nos guias correspondem à interface em inglês.
 
 - [Contas e atualizações](../accounts/): Gerencie contas e atualizações.
 - [Preferências](../preferences/): Altere a interface e as configurações do aplicativo.
-- [Mensagens e privacidade](../messages/): Envie e gerencie mensagens.
-- [Atualizações de status](../status/): Veja, reaja e publique atualizações de status.
+- [Mensagens e privacidade](../messages/): Envie e gerencie mensagens, arquive conversas e use mensagens temporárias.
+- [Atualizações de status e canais](../status/): Veja, reaja e publique atualizações de status e siga canais.
 - [Mídia e downloads](../media/): Abra e gerencie mídias.
 - [Chamadas](../calls/): Faça e receba chamadas experimentais.
 - [Dados e backups](../data/): Proteja seus dados locais.

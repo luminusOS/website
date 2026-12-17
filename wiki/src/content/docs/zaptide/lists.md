@@ -121,6 +121,6 @@ this device, so use it only as a last resort.
 If ZapTide is closed or you are signed out while a request to WhatsApp is
 still unanswered, ZapTide waits up to 10 seconds for it and then continues.
 The request is not cancelled. The attempt stays counted.
-Newsletter channels are read-only. Keyboard shortcuts and screen-reader
+Channels accept only text and polls from ZapTide. Keyboard shortcuts and screen-reader
 labels are available, but accessibility is incomplete. The account-wide
 disappearing-messages default is not supported.

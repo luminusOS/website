@@ -120,6 +120,6 @@ Se o ZapTide for fechado ou a conta desconectada enquanto uma solicitação ao
 WhatsApp ainda não tiver resposta, ele aguarda até 10 segundos e continua.
 A solicitação não é cancelada e a tentativa continua contada.
 
-Canais de newsletter são somente leitura. Há atalhos de teclado e rótulos
+Os canais aceitam apenas texto e enquetes enviados pelo ZapTide. Há atalhos de teclado e rótulos
 para leitores de tela, mas a acessibilidade está incompleta. A configuração
 padrão de mensagens temporárias para toda a conta não é compatível.
