@@ -1,14 +1,14 @@
 ---
-title: Atualizações de status
-description: Veja, reaja e publique atualizações de status do WhatsApp.
+title: Atualizações de status e canais
+description: Veja, reaja e publique atualizações de status do WhatsApp e siga canais.
 ---
 
-Abra a aba Status na barra lateral para ver as atualizações dos seus contatos,
+Abra a aba Updates na barra lateral para ver as atualizações dos seus contatos,
 das mais recentes para as mais antigas.
 
-![A aba Status da barra lateral, com a aba, a linha de novo status e as atualizações recentes destacadas.](../../../../assets/zaptide-status-guide.webp)
+![A aba Updates da barra lateral, com a aba, a linha de novo status e as atualizações recentes destacadas.](../../../../assets/zaptide-status-guide.webp)
 
-1. A aba Status. Um contador mostra as conversas com atualizações que você
+1. A aba Updates. Um contador mostra as conversas com atualizações que você
    ainda não viu.
 2. **My status** publica uma atualização sua.
 3. **Recent updates** lista as conversas dos seus contatos. Um anel colorido
@@ -55,3 +55,25 @@ telefone.
 Os status expiram após 24 horas, como no telefone. O ZapTide os guarda no
 arquivo criptografado para que continuem listados após reiniciar, e remove os
 expirados na próxima atualização da lista. Desconectar a conta também os remove.
+
+## Canais
+
+Os canais que você segue aparecem abaixo dos status na aba Updates, com os
+fixados primeiro. Para seguir um novo, escolha **+** ao lado de Channels, depois
+**Follow channel by link…**, e cole um link como
+`https://whatsapp.com/channel/…`. O ZapTide abre o canal para você ler as
+publicações antes de escolher **Follow** abaixo delas. Não é possível seguir um
+canal cujo link você não tem, por exemplo um encontrado em um diretório.
+
+Você pode ler as publicações, reagir a elas e votar nas enquetes. Os canais não
+têm respostas, e as publicações não podem ser encaminhadas nem fixadas. Clique
+com o botão direito ou mantenha pressionado um canal, ou use o menu da conversa,
+para ver seus detalhes e link, silenciar as notificações, fixá-lo ou deixar de
+segui-lo.
+
+**Create channel…** cria um canal seu, com nome, descrição e foto visíveis para
+qualquer pessoa. Como dono ou administrador, você pode publicar texto e
+enquetes, editar ou apagar suas publicações e editar o canal pelos detalhes.
+Fotos, vídeos, mensagens de voz, arquivos e figurinhas não podem ser enviados a
+um canal. Apagar um canal o remove para todos os seguidores e não pode ser
+desfeito.

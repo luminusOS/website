@@ -31,4 +31,8 @@ A removed file downloads again when you open it, if WhatsApp still has it. Files
 you cannot download again from WhatsApp are lost.
 :::
 
+Under **Download automatically**, **Always download photos in HD** also fetches
+the HD copy of a photo when it has one. It uses more data and storage, and works
+only while **Automatically download attachments** and **Images** are on.
+
 For opening and saving media, see [Media and downloads](../../media/).
