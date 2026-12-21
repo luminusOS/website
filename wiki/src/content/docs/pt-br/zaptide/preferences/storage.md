@@ -32,4 +32,8 @@ WhatsApp ainda o tiver. Arquivos que não podem ser baixados de novo do WhatsApp
 são perdidos.
 :::
 
+Em **Download automatically**, **Always download photos in HD** também baixa a
+cópia HD de uma foto quando ela existe. Usa mais dados e armazenamento, e só
+funciona com **Automatically download attachments** e **Images** ativados.
+
 Para abrir e salvar mídia, consulte [Mídia e downloads](../../media/).

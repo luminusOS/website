@@ -103,3 +103,26 @@ conversa informa mudanças no prazo.
 Escolha **Keep** no menu de uma mensagem temporária elegível para guardá-la.
 Ela mostra o marcador **Kept**. **Unkeep** restaura o prazo original; se
 ele já tiver passado, a mensagem pode desaparecer imediatamente.
+
+## Conversas arquivadas
+
+Escolha **Archive Chat** e confirme para tirar uma conversa da lista
+principal. **Unarchive Chat** a traz de volta sem pedir confirmação.
+
+Escolha **Archived** no topo da lista de conversas, ou **Archived Chats** no
+menu da conversa aberta. A linha aparece quando a conta ativa tem pelo menos uma
+conversa arquivada desbloqueada. Se não a vir, limpe a busca e os filtros e saia
+de qualquer lista personalizada. O contador mostra quantas conversas arquivadas
+têm mensagens não lidas.
+
+O arquivo tem busca e filtros próprios, e a conversa aberta continua aberta. A
+seta de voltar restaura a busca, os filtros e a posição de rolagem da lista
+principal. Abrir uma conversa por uma notificação pode redefini-los se a
+conversa ficaria oculta de outra forma.
+
+O ZapTide salva a alteração localmente primeiro. Se não conseguir enviá-la, ele
+avisa e não tenta de novo após reconectar. Alterações feitas em dois aparelhos
+quase ao mesmo tempo também podem deixá-los fora de sincronia. Se uma conversa
+mostrar **archive status uncertain**, confira no celular. Clique com o botão
+direito na conversa da lista e escolha **Review Archive Status…**;
+**Acknowledge** dispensa o aviso sem sincronizar a conversa.

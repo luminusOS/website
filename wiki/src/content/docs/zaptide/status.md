@@ -1,14 +1,14 @@
 ---
-title: Status updates
-description: Watch, react to and post WhatsApp status updates.
+title: Status updates and channels
+description: Watch, react to and post WhatsApp status updates, and follow channels.
 ---
 
-Open the Status tab in the sidebar to see updates from your contacts, newest
+Open the Updates tab in the sidebar to see updates from your contacts, newest
 first.
 
-![The Status tab of the sidebar, with the tab, the new status row and the recent updates highlighted.](../../../assets/zaptide-status-guide.webp)
+![The Updates tab of the sidebar, with the tab, the new status row and the recent updates highlighted.](../../../assets/zaptide-status-guide.webp)
 
-1. The Status tab. A badge counts threads with updates you have not seen.
+1. The Updates tab. A badge counts threads with updates you have not seen.
 2. **My status** posts your own update.
 3. **Recent updates** lists your contacts' threads. A colored ring marks a
    thread with updates you have not seen, and muted threads sit at the end.
@@ -51,3 +51,23 @@ computer and does not change the phone.
 Statuses expire after 24 hours, as on the phone. ZapTide saves them in the
 encrypted archive so they are still listed after a restart, and removes expired
 ones the next time it updates the list. Unlinking the account removes them too.
+
+## Channels
+
+Channels you follow are listed below the statuses in the Updates tab, with
+pinned channels first. To follow a new one, choose **+** next to Channels, then
+**Follow channel by link…**, and paste a link such as
+`https://whatsapp.com/channel/…`. ZapTide opens the channel so you can read its
+posts before you choose **Follow** below them. You cannot follow a channel
+whose link you do not have, for example one found in a directory.
+
+You can read posts, react to them and vote in their polls. Channels have no
+replies, and their posts cannot be forwarded or pinned. Right-click or
+long-press a channel, or use the chat menu, to see its details and link, mute
+its notifications, pin it or unfollow it.
+
+**Create channel…** makes a channel you own, with a name, description and photo
+that anyone can see. As owner or admin you can post text and polls, edit or
+delete your own posts, and edit the channel from its details. Photos, videos,
+voice notes, files and stickers cannot be sent to a channel. Deleting a channel
+removes it for every follower and cannot be undone.
