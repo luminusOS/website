@@ -26,9 +26,19 @@ O ZapTide mantém dados e credenciais separados de ZapFast, FastsApp e
 FastWhatsApp. Conecte-o separadamente. Instalações nativas e Flatpak também
 usam diretórios separados e podem exigir conexões separadas.
 
-Prévias de links acessam sites diretamente durante a escrita, sem proxies
-ou redirecionamentos. Destinos privados e reservados são bloqueados. Você
-pode desativar prévias por conta ou remover uma prévia individual.
+## Privacidade de cada conta
+
+Selecione seu avatar acima da lista de conversas e depois a engrenagem ao
+lado da conta. No perfil, role até **Privacy**. As alterações valem na hora.
+
+![Seção Privacy do perfil, com opções de confirmação de leitura, aviso de digitação e prévias de links.](../../../../assets/zaptide-privacy-guide.webp)
+
+1. **Send read receipts** avisa os contatos quando você lê as mensagens.
+2. **Send typing status** mostra aos contatos quando você está digitando.
+3. **Link previews** permite que o ZapTide acesse os sites diretamente
+   enquanto você escreve. Desative a opção para a conta ou remova a prévia
+   de uma mensagem. O ZapTide bloqueia destinos privados e reservados e
+   não usa proxies nem redirecionamentos.
 
 Se as configurações do telefone não puderem ser lidas, as conversas salvas
 continuam disponíveis com um aviso. Conversas bloqueadas no telefone continuam

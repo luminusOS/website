@@ -28,8 +28,11 @@ answer**, and ignoring it leaves a missed call. There is no hold or busy reply.
 Only one waiting call is announced; a third just rings. Group calls do not
 ring, and quitting ends the call.
 
-Calls use WhatsApp relay servers over UDP and the default microphone and
-speaker. Video needs a camera, an H.264 encoder (`openh264` or `x264`) and a
+Choose your microphone, speaker, and camera in
+[Preferences → Messaging](../preferences/messaging/).
+
+Calls use WhatsApp relay servers over UDP. Video needs a camera, an H.264
+encoder (`openh264` or `x264`) and a
 decoder (`libav` or `openh264`). Without a camera the call can continue without
 your picture. Outside a sandbox, ZapTide tries direct camera access, then the
 camera portal if it finds none.

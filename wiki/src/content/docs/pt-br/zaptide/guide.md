@@ -3,15 +3,20 @@ title: Como usar o ZapTide
 description: Encontre instruções sobre conversas, configurações, chamadas e dados locais.
 ---
 
-Escolha um assunto:
+Use as três abas abaixo da busca para alternar entre conversas, atualizações
+e chamadas. Os nomes dos controles nos guias seguem a interface em inglês.
 
-Os nomes dos controles nos guias correspondem à interface em inglês.
+![Abas Chats, Updates e Calls no alto da barra lateral.](../../../../assets/zaptide-navigation-guide.webp)
 
-- [Contas e atualizações](../accounts/): Gerencie contas e atualizações.
+1. Abra **Chats** para [enviar mensagens ou arquivar conversas](../messages/).
+   Use o filtro para [encontrar conversas por lista](../lists/).
+2. Em **Updates**, você pode [publicar um status ou seguir um canal](../status/).
+3. **Calls** mostra o histórico de chamadas, inclusive as perdidas.
+   As [chamadas de voz e vídeo](../calls/) são experimentais.
+
+## Outros assuntos
+
+- [Contas e atualizações](../accounts/): Conecte outra conta ou atualize o ZapTide.
 - [Preferências](../preferences/): Altere a interface e as configurações do aplicativo.
-- [Mensagens e privacidade](../messages/): Envie e gerencie mensagens, arquive conversas e use mensagens temporárias.
-- [Atualizações de status e canais](../status/): Veja, reaja e publique atualizações de status e siga canais.
-- [Mídia e downloads](../media/): Abra e gerencie mídias.
-- [Chamadas](../calls/): Faça e receba chamadas experimentais.
+- [Mídia e downloads](../media/): Envie fotos em HD e gerencie downloads.
 - [Dados e backups](../data/): Proteja seus dados locais.
-- [Listas e limitações](../lists/): Gerencie listas personalizadas e consulte limitações.

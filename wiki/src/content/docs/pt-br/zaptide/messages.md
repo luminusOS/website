@@ -7,18 +7,16 @@ description: Envie e gerencie mensagens.
 
 ### Escreva e abra conversas
 
-![A janela do ZapTide com os controles do campo de mensagem destacados.](../../../../assets/zaptide-chat-guide.webp)
+Em uma janela larga, os botões de emoji e de figurinhas ficam ao lado do clipe.
+
+![Menu da conta e os cinco botões ao lado do campo de mensagem em uma janela larga.](../../../../assets/zaptide-chat-guide.webp)
 
 1. O avatar abre o menu da conta.
 2. O clipe anexa fotos, vídeos e arquivos.
 3. O botão de emoji abre o seletor de emojis.
 4. O botão de figurinhas abre o seletor de figurinhas.
 5. O microfone grava uma mensagem de voz.
-6. O botão de envio envia a mensagem.
-
-Em uma janela estreita, como a de um celular com Linux na vertical, emojis e
-figurinhas não têm botões próprios. Abra o menu do clipe e escolha **Emoji** ou
-**Sticker**.
+6. O avião de papel envia a mensagem.
 
 Enter envia a mensagem e Shift+Enter insere uma linha; esse comportamento é
 configurável. Escape dispensa seleção, edição ou resposta antes de fechar a
@@ -41,6 +39,22 @@ ZapTide usa o código internacional digitado em vez do país selecionado.
 Confira a prévia internacional antes de escolher **Add contact**. O aplicativo
 consulta o número no WhatsApp somente após a confirmação.
 
+### Emojis e figurinhas no celular
+
+Em uma janela estreita, como a de um celular na vertical, os emojis e as
+figurinhas ficam no menu do clipe.
+
+![Menu do clipe no celular, com Emoji e Sticker na primeira linha e o campo de mensagem embaixo.](../../../../assets/zaptide-phone-guide.webp)
+
+1. Toque no clipe para abrir o menu.
+2. Em **Emoji**, escolha um emoji para incluir na mensagem.
+3. Em **Sticker**, escolha uma figurinha da sua coleção.
+4. Toque no campo de mensagem para abrir o teclado. Ao entrar na conversa,
+   o teclado fica fechado para você ler as mensagens.
+
+Para abrir o menu de uma mensagem, toque nela e segure. Você pode responder,
+copiar o texto e editar as mensagens que enviou.
+
 ### Formate mensagens
 
 O campo de mensagem e os balões aceitam a formatação do WhatsApp:
@@ -58,10 +72,6 @@ O campo mantém os delimitadores visíveis e envia o texto original. Itens de
 lista mantêm a indentação ao quebrar linha, e links permanecem selecionáveis
 e clicáveis. Balões se ajustam ao texto até o limite de largura da conversa;
 nomes, citações e anexos podem precisar de mais espaço.
-
-![Conversa de grupo no ZapTide com imagem, áudio, enquete e campo de mensagem.](../../../../assets/zaptide-media.webp)
-
-As duas capturas mostram conversas fictícias.
 
 A formatação ainda não atingiu os limites necessários de processamento e
 memória para mensagens grandes com muita formatação e não está pronta para
@@ -110,11 +120,16 @@ ele já tiver passado, a mensagem pode desaparecer imediatamente.
 
 ## Conversas arquivadas
 
-Escolha **Archive Chat** e confirme para tirar uma conversa da lista
-principal. **Unarchive Chat** a traz de volta sem pedir confirmação.
+![Menu de três pontos de uma conversa, com as opções Archive Chat e Archived Chats em destaque.](../../../../assets/zaptide-archive-guide.webp)
 
-Escolha **Archived** no topo da lista de conversas, ou **Archived Chats** no
-menu da conversa aberta. A linha aparece quando a conta ativa tem pelo menos uma
+1. Abra o menu de três pontos no topo da conversa.
+2. Escolha **Archive Chat** e confirme para tirar a conversa da lista principal.
+3. Escolha **Archived Chats** para ver as conversas arquivadas. Para trazer
+   uma delas de volta, abra o menu da conversa e escolha **Unarchive Chat**.
+   O ZapTide não pede confirmação para desarquivar.
+
+Você também pode abrir **Archived** no topo da lista de conversas.
+Essa opção aparece quando a conta ativa tem pelo menos uma
 conversa arquivada desbloqueada. Se não a vir, limpe a busca e os filtros e saia
 de qualquer lista personalizada. O contador mostra quantas conversas arquivadas
 têm mensagens não lidas.
@@ -130,3 +145,5 @@ quase ao mesmo tempo também podem deixá-los fora de sincronia. Se uma conversa
 mostrar **archive status uncertain**, confira no celular. Clique com o botão
 direito na conversa da lista e escolha **Review Archive Status…**;
 **Acknowledge** dispensa o aviso sem sincronizar a conversa.
+
+As conversas nas capturas de tela são fictícias.

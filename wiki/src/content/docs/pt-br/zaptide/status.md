@@ -58,12 +58,18 @@ expirados na próxima atualização da lista. Desconectar a conta também os rem
 
 ## Canais
 
-Os canais que você segue aparecem abaixo dos status na aba Updates, com os
-fixados primeiro. Para seguir um novo, escolha **+** ao lado de Channels, depois
-**Follow channel by link…**, e cole um link como
-`https://whatsapp.com/channel/…`. O ZapTide abre o canal para você ler as
-publicações antes de escolher **Follow** abaixo delas. Não é possível seguir um
-canal cujo link você não tem, por exemplo um encontrado em um diretório.
+Na aba **Updates**, os canais que você segue ficam abaixo dos status dos
+contatos. Os canais fixados aparecem primeiro.
+
+![Botão de mais ao lado de Channels e o menu com as opções de seguir e criar um canal.](../../../../assets/zaptide-channels-guide.webp)
+
+1. Selecione **+** ao lado de **Channels**.
+2. Para seguir um canal, escolha **Follow channel by link…** e cole o link
+   de convite (`https://whatsapp.com/channel/…`). Selecione **Open Channel**
+   para ler as publicações e depois **Follow** abaixo delas. Você precisa do
+   link para seguir o canal.
+3. Para abrir seu próprio canal, escolha **Create channel…**. Qualquer pessoa
+   pode ver o nome, a descrição e a foto que você escolher.
 
 Você pode ler as publicações, reagir a elas e votar nas enquetes. Os canais não
 têm respostas, e as publicações não podem ser encaminhadas nem fixadas. Clique
@@ -71,8 +77,7 @@ com o botão direito ou mantenha pressionado um canal, ou use o menu da conversa
 para ver seus detalhes e link, silenciar as notificações, fixá-lo ou deixar de
 segui-lo.
 
-**Create channel…** cria um canal seu, com nome, descrição e foto visíveis para
-qualquer pessoa. Como dono ou administrador, você pode publicar texto e
+Como dono ou administrador, você pode publicar texto e
 enquetes, editar ou apagar suas publicações e editar o canal pelos detalhes.
 Fotos, vídeos, mensagens de voz, arquivos e figurinhas não podem ser enviados a
 um canal. Apagar um canal o remove para todos os seguidores e não pode ser

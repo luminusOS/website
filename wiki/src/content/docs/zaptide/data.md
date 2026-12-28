@@ -25,9 +25,19 @@ ZapTide keeps its data and credentials separate from ZapFast, FastsApp and
 FastWhatsApp. Link it separately. Native and Flatpak runs also use separate
 data directories and may need separate linking.
 
-Link previews contact websites directly while composing, without proxies or
-redirects. Private and reserved destinations are blocked. Disable previews
-per account or remove an individual preview.
+## Privacy settings for each account
+
+Select your avatar above the chat list, then the gear next to the account.
+Scroll to **Privacy** in your profile. These switches take effect immediately.
+
+![The Privacy section of the profile, with switches for read receipts, typing status, and link previews.](../../../assets/zaptide-privacy-guide.webp)
+
+1. **Send read receipts** lets contacts know when you read their messages.
+2. **Send typing status** lets contacts see when you're typing.
+3. **Link previews** lets ZapTide contact websites directly while you write.
+   Turn it off for this account or remove the preview from a single message.
+   ZapTide blocks private and reserved destinations and uses no proxies or
+   redirects.
 
 If phone settings cannot be read, stored chats remain available with a notice.
 Chats locked on the phone stay hidden, including their calls and starred

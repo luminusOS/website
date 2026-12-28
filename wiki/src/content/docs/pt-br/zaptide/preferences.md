@@ -3,17 +3,17 @@ title: Preferências
 description: Abra as preferências do ZapTide e encontre cada configuração, página por página.
 ---
 
-Abra o menu principal do ZapTide e escolha **Preferences**. A janela tem seis
-páginas, exibidas como abas na parte inferior: **Appearance**, **Account**,
-**Notifications**, **Storage**, **Background** e **Messaging**. Use o botão de
-busca no canto superior esquerdo para achar uma configuração pelo nome.
+![Menu principal acima da lista de conversas, com a opção Preferences em destaque.](../../../../assets/zaptide-preferences-guide.webp)
 
-As alterações valem assim que você as faz. A única exceção é o idioma da
-interface, que exige reabrir o aplicativo.
+1. Abra o menu de três linhas acima da lista de conversas.
+2. Escolha **Preferences**.
 
-Cada página abaixo tem uma captura com destaques numerados. Os números
-correspondem às configurações listadas abaixo da captura. As capturas mostram
-conversas fictícias. Os nomes dos controles correspondem à interface em inglês.
+Use as abas na parte de baixo da janela ou a busca no canto superior esquerdo
+para encontrar uma configuração. A maioria das alterações vale na hora.
+Se mudar o idioma, feche e reabra o ZapTide.
+A troca de dispositivos vale a partir da próxima chamada ou gravação.
+
+Os nomes dos controles seguem a interface em inglês.
 
 | Página | O que controla |
 | --- | --- |
@@ -22,4 +22,4 @@ conversas fictícias. Os nomes dos controles correspondem à interface em inglê
 | [Notificações](notifications/) | Alertas, som e quando o ZapTide fica offline. |
 | [Armazenamento](storage/) | Downloads automáticos, pasta de downloads e limpeza. |
 | [Segundo plano](background/) | O que acontece ao fechar a janela. |
-| [Mensagens](messaging/) | Reprodução de mensagens de voz. |
+| [Mensagens](messaging/) | Velocidade das mensagens de voz, microfone, alto-falante e câmera. |
