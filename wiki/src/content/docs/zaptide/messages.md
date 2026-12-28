@@ -16,6 +16,10 @@ description: Send and manage messages.
 5. The microphone records a voice message.
 6. The send button sends the message.
 
+In a narrow window, such as on a Linux phone held upright, emoji and stickers
+have no buttons of their own. Open the paperclip menu and choose **Emoji** or
+**Sticker**.
+
 Enter sends and Shift+Enter adds a line; this is configurable. Escape dismisses
 selection, edits or replies before closing the chat. **Close Chat** returns
 home, keeps drafts and marks nothing as read. Choosing an emoji returns focus
