@@ -16,6 +16,10 @@ description: Envie e gerencie mensagens.
 5. O microfone grava uma mensagem de voz.
 6. O botão de envio envia a mensagem.
 
+Em uma janela estreita, como a de um celular com Linux na vertical, emojis e
+figurinhas não têm botões próprios. Abra o menu do clipe e escolha **Emoji** ou
+**Sticker**.
+
 Enter envia a mensagem e Shift+Enter insere uma linha; esse comportamento é
 configurável. Escape dispensa seleção, edição ou resposta antes de fechar a
 conversa. **Close Chat** volta à tela inicial, preserva rascunhos e não marca
