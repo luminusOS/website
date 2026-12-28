@@ -54,20 +54,25 @@ ones the next time it updates the list. Unlinking the account removes them too.
 
 ## Channels
 
-Channels you follow are listed below the statuses in the Updates tab, with
-pinned channels first. To follow a new one, choose **+** next to Channels, then
-**Follow channel by link…**, and paste a link such as
-`https://whatsapp.com/channel/…`. ZapTide opens the channel so you can read its
-posts before you choose **Follow** below them. You cannot follow a channel
-whose link you do not have, for example one found in a directory.
+In **Updates**, the channels you follow appear below your contacts' status
+updates. Pinned channels come first.
+
+![The plus button next to Channels and its menu for following or creating a channel.](../../../assets/zaptide-channels-guide.webp)
+
+1. Select **+** next to **Channels**.
+2. To follow a channel, choose **Follow channel by link…** and paste its
+   invite link (`https://whatsapp.com/channel/…`). Choose **Open Channel**
+   to read the posts, then **Follow** below them. You need a link to follow
+   a channel.
+3. To start your own channel, choose **Create channel…**. Anyone can see
+   the name, description, and photo you choose.
 
 You can read posts, react to them and vote in their polls. Channels have no
 replies, and their posts cannot be forwarded or pinned. Right-click or
 long-press a channel, or use the chat menu, to see its details and link, mute
 its notifications, pin it or unfollow it.
 
-**Create channel…** makes a channel you own, with a name, description and photo
-that anyone can see. As owner or admin you can post text and polls, edit or
+As an owner or admin, you can post text and polls, edit or
 delete your own posts, and edit the channel from its details. Photos, videos,
 voice notes, files and stickers cannot be sent to a channel. Deleting a channel
 removes it for every follower and cannot be undone.

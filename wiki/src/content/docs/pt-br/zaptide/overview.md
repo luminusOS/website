@@ -22,9 +22,16 @@ Nunca compartilhe um código de conexão real.
 
 ![Ilustração de um celular conectado a um notebook com o ZapTide.](../../../../assets/zaptide-link.svg)
 
-![Janela do ZapTide com lista de conversas à esquerda e mensagens à direita.](../../../../assets/zaptide-chat.webp)
+## Envie a primeira mensagem
 
-A captura mostra conversas e contatos fictícios.
+![Busca e lista de conversas à esquerda, com o campo de mensagem e o botão de envio na parte inferior da conversa.](../../../../assets/zaptide-chat.webp)
+
+1. Digite um nome em **Search chats**.
+2. Selecione a conversa. Confira o nome e a foto no topo da tela.
+3. Escreva no campo de mensagem no rodapé da conversa.
+4. Selecione o avião de papel para enviar.
+
+Os contatos e as conversas nas capturas de tela são fictícios.
 
 ## Use o ZapTide
 

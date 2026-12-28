@@ -21,9 +21,16 @@ Never share a real linking code.
 
 ![Illustration of a phone linked to a laptop running ZapTide.](../../../assets/zaptide-link.svg)
 
-![ZapTide window with a chat list on the left and messages on the right.](../../../assets/zaptide-chat.webp)
+## Send your first message
 
-The screenshot shows fictional conversations and contacts.
+![Search and chat list on the left, with the message field and send button at the bottom of the conversation.](../../../assets/zaptide-chat.webp)
+
+1. Type a name in **Search chats**.
+2. Select the chat. Check the name and photo at the top of the conversation.
+3. Write your message in the field at the bottom.
+4. Select the paper plane to send it.
+
+The contacts and conversations in the screenshots are fictional.
 
 ## Use ZapTide
 

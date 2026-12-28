@@ -7,18 +7,16 @@ description: Send and manage messages.
 
 ### Write and open chats
 
-![The ZapTide window with the composer controls highlighted.](../../../assets/zaptide-chat-guide.webp)
+In a wide window, the emoji and sticker buttons sit next to the paperclip.
+
+![The account menu and the five buttons beside the message field in a wide window.](../../../assets/zaptide-chat-guide.webp)
 
 1. The avatar opens your account menu.
 2. The paperclip attaches photos, videos and files.
 3. The emoji button opens the emoji picker.
 4. The sticker button opens the sticker picker.
 5. The microphone records a voice message.
-6. The send button sends the message.
-
-In a narrow window, such as on a Linux phone held upright, emoji and stickers
-have no buttons of their own. Open the paperclip menu and choose **Emoji** or
-**Sticker**.
+6. The paper plane sends your message.
 
 Enter sends and Shift+Enter adds a line; this is configurable. Escape dismisses
 selection, edits or replies before closing the chat. **Close Chat** returns
@@ -41,6 +39,22 @@ with `+` or `00`, ZapTide uses the country code you entered instead of the
 selected country. Check the international preview before choosing
 **Add contact**. ZapTide checks the number on WhatsApp only after you confirm.
 
+### Emoji and stickers on a phone
+
+In a narrow window, such as on a phone held upright, open the paperclip
+menu to find emoji and stickers.
+
+![The paperclip menu on a phone, with Emoji and Sticker in the top row and the message field below.](../../../assets/zaptide-phone-guide.webp)
+
+1. Tap the paperclip to open the menu.
+2. **Emoji** adds an emoji to your message.
+3. **Sticker** opens your sticker collection.
+4. Tap the message field to bring up the keyboard. Opening a chat leaves it
+   closed so you can read the conversation.
+
+To open a message's menu, press and hold the message. You can reply or
+copy text, and edit your own messages.
+
 ### Format messages
 
 The composer and bubbles support WhatsApp formatting:
@@ -58,10 +72,6 @@ The composer keeps delimiters visible and sends the original text. List items
 keep their indentation when wrapped, and links remain selectable and clickable.
 Bubbles fit their text up to the conversation's width limit; sender names,
 quotes and attachments may need more space.
-
-![A group conversation in ZapTide with an image, voice message, poll, and message field.](../../../assets/zaptide-media.webp)
-
-Both screenshots show fictional conversations.
 
 Formatting has not met the required work and whole-process memory bounds for
 large, densely formatted messages and is not release-ready. The private GTK
@@ -109,11 +119,15 @@ message can disappear immediately.
 
 ## Archived chats
 
-Choose **Archive Chat** and confirm to move a chat out of the main list.
-**Unarchive Chat** moves it back without asking.
+![An open chat's three-dot menu with Archive Chat and Archived Chats highlighted.](../../../assets/zaptide-archive-guide.webp)
 
-Choose **Archived** at the top of the chat list, or **Archived Chats** in the
-open chat's menu. The row appears when the active account has at least one
+1. Open the three-dot menu at the top of the conversation.
+2. Choose **Archive Chat** and confirm to move this chat out of the main list.
+3. Choose **Archived Chats** to see the archive. To move a chat back, open
+   its menu and choose **Unarchive Chat**. This takes effect immediately.
+
+You can also open **Archived** at the top of the chat list. The row
+appears when the active account has at least one
 unlocked archived chat. If you do not see it, clear the search and filters and
 leave any custom list. The counter shows how many archived chats have unread
 messages.
@@ -129,3 +143,5 @@ nearly the same time can also leave them out of sync. If a chat says **archive
 status uncertain**, check it on your phone. Right-click the chat in the list and
 choose **Review Archive Status…**; **Acknowledge** dismisses the warning
 without syncing the chat.
+
+The screenshots show fictional conversations.

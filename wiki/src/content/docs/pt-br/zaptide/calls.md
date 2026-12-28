@@ -31,8 +31,11 @@ nem resposta de ocupado. Apenas uma chamada em espera é anunciada; uma
 terceira apenas toca. Chamadas em grupo não tocam, e encerrar o aplicativo
 encerra a chamada.
 
-As chamadas usam servidores de retransmissão do WhatsApp por UDP e o microfone
-e alto-falante padrão. Vídeo precisa de câmera, codificador H.264 (`openh264`
+Escolha o microfone, o alto-falante e a câmera em
+[Preferences → Messaging](../preferences/messaging/).
+
+As chamadas usam servidores de retransmissão do WhatsApp por UDP.
+Vídeo precisa de câmera, codificador H.264 (`openh264`
 ou `x264`) e decodificador (`libav` ou `openh264`). Sem câmera, a chamada
 pode continuar sem sua imagem. Fora de uma sandbox, o ZapTide tenta acesso
 direto à câmera e depois usa o portal se não encontrar uma.

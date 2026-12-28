@@ -3,17 +3,40 @@ title: Media and downloads
 description: Open and manage media.
 ---
 
-Photos and playable videos open in the main panel. Back or Escape returns to
-the chat. Photos support zoom and album navigation; videos have playback,
-volume and fullscreen controls. **View Caption** opens a long caption without
-shrinking the media. **Open With Another App** remains available. Right-click
-a downloaded photo and choose **Copy Image** to copy it to the clipboard.
+## Open a photo or play a voice message
+
+![A group chat with a photo, the play button on a voice message, and its playback speed.](../../../assets/zaptide-media.webp)
+
+1. Select the photo to zoom in or browse the album. Press Escape or choose
+   **Back** to return to the chat.
+2. Select the triangle to play the voice message.
+3. Select the speed, shown here as **1×**, to change it.
+
+Videos open in the same panel, with volume and fullscreen controls.
+**View Caption** opens a long caption without shrinking the photo or video.
+You can also choose **Open With Another App**. To copy a downloaded photo
+to the clipboard, right-click it and choose **Copy Image**.
 
 ## Send photos, videos and audio
 
-A photo sent as a photo is turned upright, reduced to at most 1600 pixels on its
-long side and saved again as JPEG, which removes its metadata, including any
-location. This covers JPEG, PNG, WebP, BMP and TIFF. Other image formats, such
+![A photo ready to send, with the paperclip, preview, HD option, and send button highlighted.](../../../assets/zaptide-attachments-guide.webp)
+
+1. Open the paperclip menu. Choose **Gallery** for photos or videos, or
+   **Files** to send the original file as a document.
+2. Check the preview. Select **×** to remove a file before sending.
+3. For a higher resolution, turn on **HD** above the preview. This setting
+   applies only to this send.
+4. Select the paper plane to send the attachment.
+
+With **HD**, photos can be up to 2560 pixels on the long side and videos
+up to 720p. The standard limits are 1600 pixels and 480p. ZapTide sends one
+copy and shows a progress circle over the dimmed attachment during upload.
+
+### File formats and metadata
+
+When you send a photo, ZapTide turns it upright, resizes it to fit the chosen
+resolution, and saves it as a JPEG. This removes metadata, including any
+location. This applies to JPEG, PNG, WebP, BMP, and TIFF. Other image formats, such
 as HEIC, AVIF or SVG, are not sent as photos because their metadata could not
 be removed. Send them as a document to share the original file.
 
@@ -25,11 +48,10 @@ and neither is a status video in a format that cannot be blanked. Send a file
 as a document to share it unchanged. Documents, forwarded messages and stickers
 keep what they carry.
 
-Turn on **HD** above the staged files to send photos at up to 2560 pixels and
-videos at up to 720p, instead of 1600 pixels and 480p. It applies to that send
-only, as a single copy. A video that other clients may not play, or that is
-larger than the chosen size, is converted to H.264 before upload. While a file
-is being sent, the chat shows it dimmed with a progress circle.
+ZapTide converts a video to H.264 if it exceeds the chosen size or if other
+clients might have trouble playing it.
+
+### Receive HD photos
 
 When someone sends a photo in HD, the chat shows the standard copy and an **HD**
 button with the size of the larger one. Once downloaded, the HD copy replaces

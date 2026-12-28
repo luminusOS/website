@@ -3,17 +3,14 @@ title: Preferences
 description: Open ZapTide preferences and find every setting, page by page.
 ---
 
-Open the main ZapTide menu and select **Preferences**. The window has six
-pages, shown as tabs at the bottom: **Appearance**, **Account**,
-**Notifications**, **Storage**, **Background** and **Messaging**. Use the
-search button at the top left to find a setting by name.
+![The main menu above the chat list, with Preferences highlighted.](../../../assets/zaptide-preferences-guide.webp)
 
-Changes apply as soon as you make them. The only exception is the interface
-language, which needs a restart.
+1. Open the three-line menu above the chat list.
+2. Choose **Preferences**.
 
-Each page below has a screenshot with numbered highlights. The numbers match
-the settings listed under the screenshot. The screenshots show fictional
-conversations.
+Use the tabs at the bottom or the search button at the top left to find a
+setting. Most changes apply immediately. Restart ZapTide after changing the
+interface language. Device changes apply to the next call or recording.
 
 | Page | What it controls |
 | --- | --- |
@@ -22,4 +19,4 @@ conversations.
 | [Notifications](notifications/) | Alerts, sound and when ZapTide goes offline. |
 | [Storage](storage/) | Automatic downloads, the download folder and cleanup. |
 | [Background](background/) | What happens when you close the window. |
-| [Messaging](messaging/) | Voice message playback. |
+| [Messaging](messaging/) | Voice message speed, microphone, speaker, and camera. |
