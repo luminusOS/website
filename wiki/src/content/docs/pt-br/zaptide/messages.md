@@ -15,13 +15,21 @@ Em uma janela larga, os botões de emoji e de figurinhas ficam ao lado do clipe.
 2. O clipe anexa fotos, vídeos e arquivos.
 3. O botão de emoji abre o seletor de emojis.
 4. O botão de figurinhas abre o seletor de figurinhas.
-5. O microfone grava uma mensagem de voz.
+5. Selecione o microfone para gravar um áudio. Ele aparece quando o campo
+   de mensagem está vazio.
 6. O avião de papel envia a mensagem.
 
 Enter envia a mensagem e Shift+Enter insere uma linha; esse comportamento é
 configurável. Escape dispensa seleção, edição ou resposta antes de fechar a
 conversa. **Close Chat** volta à tela inicial, preserva rascunhos e não marca
 mensagens como lidas. Escolher um emoji devolve o foco ao campo de mensagem.
+
+Enquanto você grava, os botões para enviar ou descartar o áudio aparecem
+no lugar do campo de mensagem. Em conversas somente leitura, esse espaço
+mostra um aviso.
+
+Para responder, passe o ponteiro sobre a mensagem e selecione a seta curva
+na outra ponta da linha.
 
 Para gerenciar uma conversa sem abri-la, clique com o botão direito na linha
 da barra lateral ou selecione-a e pressione Shift+F10. Para ampliar a foto
@@ -38,6 +46,16 @@ telefone fixo quanto para celular. Se o número começar com `+` ou `00`, o
 ZapTide usa o código internacional digitado em vez do país selecionado.
 Confira a prévia internacional antes de escolher **Add contact**. O aplicativo
 consulta o número no WhatsApp somente após a confirmação.
+
+### Volte à última mensagem
+
+Role para cima para ler mensagens antigas. Uma seta para baixo aparece no
+canto inferior direito da conversa. O número acima dela indica quantas
+mensagens você recebeu enquanto lia. Carregar mensagens antigas não aumenta
+a contagem.
+
+Selecione a seta para ir à última mensagem. Ao chegar ao fim da conversa ou
+abrir outra, o contador desaparece.
 
 ### Emojis e figurinhas no celular
 
@@ -70,8 +88,9 @@ O campo de mensagem e os balões aceitam a formatação do WhatsApp:
 
 O campo mantém os delimitadores visíveis e envia o texto original. Itens de
 lista mantêm a indentação ao quebrar linha, e links permanecem selecionáveis
-e clicáveis. Balões se ajustam ao texto até o limite de largura da conversa;
-nomes, citações e anexos podem precisar de mais espaço.
+e clicáveis. Os balões se ajustam ao texto, mas nomes, citações e anexos
+podem deixá-los mais largos. O horário, as marcas de entrega e indicações
+como **Forwarded** ficam abaixo do texto.
 
 A formatação ainda não atingiu os limites necessários de processamento e
 memória para mensagens grandes com muita formatação e não está pronta para
