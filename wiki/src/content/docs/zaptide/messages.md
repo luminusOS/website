@@ -15,13 +15,20 @@ In a wide window, the emoji and sticker buttons sit next to the paperclip.
 2. The paperclip attaches photos, videos and files.
 3. The emoji button opens the emoji picker.
 4. The sticker button opens the sticker picker.
-5. The microphone records a voice message.
+5. Select the microphone to record a voice message. It appears when the
+   message field is empty.
 6. The paper plane sends your message.
 
 Enter sends and Shift+Enter adds a line; this is configurable. Escape dismisses
 selection, edits or replies before closing the chat. **Close Chat** returns
 home, keeps drafts and marks nothing as read. Choosing an emoji returns focus
 to the composer.
+
+While you record, the buttons to send or discard the recording replace the
+message field. In a read-only chat, a notice appears there instead.
+
+To reply, move the pointer over a message and select the curved arrow on
+the opposite side of the row.
 
 To manage a conversation without opening it, right-click its row in the
 sidebar, or focus the row and press Shift+F10. To enlarge a contact's profile
@@ -38,6 +45,15 @@ can enter a fixed line or mobile number with its DDD. If the number starts
 with `+` or `00`, ZapTide uses the country code you entered instead of the
 selected country. Check the international preview before choosing
 **Add contact**. ZapTide checks the number on WhatsApp only after you confirm.
+
+### Return to the latest message
+
+Scroll up to read older messages. A down arrow appears in the lower right
+of the chat. The number above it counts messages you receive while you read.
+Loading older messages doesn't add to the count.
+
+Select the arrow to jump to the latest message. The count clears when you
+reach the bottom or switch chats.
 
 ### Emoji and stickers on a phone
 
@@ -70,8 +86,9 @@ The composer and bubbles support WhatsApp formatting:
 
 The composer keeps delimiters visible and sends the original text. List items
 keep their indentation when wrapped, and links remain selectable and clickable.
-Bubbles fit their text up to the conversation's width limit; sender names,
-quotes and attachments may need more space.
+Bubbles fit their text, but sender names, quotes and attachments can make
+them wider. The time, delivery marks and labels such as **Forwarded** appear
+below the text.
 
 Formatting has not met the required work and whole-process memory bounds for
 large, densely formatted messages and is not release-ready. The private GTK
