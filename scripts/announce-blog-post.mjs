@@ -3,7 +3,7 @@ import { createHmac, randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
-const SITE = process.env.BLOG_BASE_URL ?? 'https://luminusos.org/blog';
+const SITE = process.env.BLOG_BASE_URL ?? 'https://blog.luminusos.org';
 const POSTS = 'blog/src/content/posts/';
 const X_API_URL = 'https://api.x.com/2/tweets';
 
