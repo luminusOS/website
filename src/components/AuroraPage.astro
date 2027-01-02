@@ -19,7 +19,7 @@ const page = t.auroraPage;
 const p = langPrefix(lang);
 const homeHref = `${mainSite}${p}` || '/';
 
-const fallbackVersion = 'v51.1';
+const fallbackVersion = 'v51.2';
 
 ---
 
@@ -89,7 +89,7 @@ const fallbackVersion = 'v51.1';
             <ul role="list">
               {page.moduleGroups.map((group) => (
                 <li>
-                  <a href={`#modules-${group.icon}`}>
+                  <a href={`#modules-${group.id}`}>
                     <ProductIcon name={group.icon} />
                     <span>{group.name}</span>
                   </a>
@@ -100,10 +100,10 @@ const fallbackVersion = 'v51.1';
 
           <div class="module-groups">
             {page.moduleGroups.map((group) => (
-              <section class="module-group" aria-labelledby={`modules-${group.icon}`}>
+              <section class="module-group" aria-labelledby={`modules-${group.id}`}>
                 <header class="module-group-head">
                   <span class="module-group-icon"><ProductIcon name={group.icon} /></span>
-                  <h3 class="module-group-title" id={`modules-${group.icon}`} tabindex="-1">{group.name}</h3>
+                  <h3 class="module-group-title" id={`modules-${group.id}`} tabindex="-1">{group.name}</h3>
                 </header>
                 <ul class="module-list" role="list">
                   {group.modules.map((module) => (
