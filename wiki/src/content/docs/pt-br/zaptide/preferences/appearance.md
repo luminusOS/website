@@ -12,9 +12,9 @@ de digitar.
 
 1. **Language**: o idioma da interface do ZapTide. Escolha **System default**
    para acompanhar a área de trabalho, ou **English**, **Español**,
-   **Português (Brasil)** ou **Türkçe**. Encerre com Ctrl+Q e abra novamente
-   para aplicar. Controles padrão do GTK e diálogos do sistema continuam
-   seguindo o idioma da área de trabalho.
+   **Português (Brasil)**, **Türkçe**, **Italiano** ou **Deutsch**. Encerre com
+   Ctrl+Q e abra novamente para aplicar. Controles padrão do GTK e diálogos do
+   sistema continuam seguindo o idioma da área de trabalho.
 2. **Theme**: **Follow system**, **Light** ou **Dark**.
 3. **Custom palette**: use uma paleta da pasta de temas no lugar das cores
    padrão. Escolha **System palette** para voltar às cores padrão. O botão de

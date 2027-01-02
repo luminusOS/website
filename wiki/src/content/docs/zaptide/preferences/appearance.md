@@ -10,9 +10,10 @@ Open **Preferences → Appearance** to change how ZapTide looks and how you type
 ![The Appearance page of the preferences, with each setting highlighted and numbered.](../../../../assets/preferences-appearance.png)
 
 1. **Language**: the language of the ZapTide interface. Choose **System default**
-   to follow the desktop, or pick **English**, **Español**, **Português (Brasil)**
-   or **Türkçe**. Quit with Ctrl+Q and reopen ZapTide to apply it. Standard GTK
-   controls and system dialogs keep following the desktop language.
+   to follow the desktop, or pick **English**, **Español**, **Português (Brasil)**,
+   **Türkçe**, **Italiano** or **Deutsch**. Quit with Ctrl+Q and reopen ZapTide to
+   apply it. Standard GTK controls and system dialogs keep following the desktop
+   language.
 2. **Theme**: **Follow system**, **Light** or **Dark**.
 3. **Custom palette**: use a palette from the themes folder instead of the
    default colors. Choose **System palette** to go back to the standard colors.
